@@ -116,7 +116,7 @@ out_png = out_dir / "UN_singlelayer_risk_heatmap_iso2_formatted.png"
 plt.savefig(out_png, dpi=300, bbox_inches="tight")
 plt.show()
 
-print(f"✅ UN 히트맵 저장 완료: {out_png}")
+print(f"UN 히트맵 저장 완료: {out_png}")
 
 
 
@@ -241,4 +241,4 @@ out_png = out_dir / "UN_singlelayer_risk_heatmap_iso2_formatted.png"
 plt.savefig(out_png, dpi=300, bbox_inches="tight")
 plt.show()
 
-print(f"✅ UN 히트맵 저장 완료: {out_png}")
+print(f"UN 히트맵 저장 완료: {out_png}")

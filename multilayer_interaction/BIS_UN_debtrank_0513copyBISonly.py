@@ -276,7 +276,7 @@ def run_simulation(
             df = pd.DataFrame(hist, columns=countries)
             df.index.name = "Step"
             df.to_excel(writer, sheet_name=sheet_name)
-    print(f"📓 Results saved → {excel_out}")
+    print(f"Results saved → {excel_out}")
 
     lev_out = out_dir / f"{dataset}_leverage_matrices.xlsx"
     with pd.ExcelWriter(lev_out) as writer:
@@ -284,10 +284,10 @@ def run_simulation(
             df = pd.DataFrame(mat, index=countries, columns=countries)
             df.index.name = "From"; df.columns.name = "To"
             df.to_excel(writer, sheet_name=str(per)[:31])
-    print(f"📓 Leverage matrices saved → {lev_out}")
+    print(f"Leverage matrices saved → {lev_out}")
 
     if make_animation:
-        print("🎞  Generating animation … this can take a while on first run")
+        print("Generating animation … this can take a while on first run")
         _make_animation(results, wm, countries, coords, out_dir / f"{dataset}_propagation.mp4")
 
 
@@ -330,7 +330,7 @@ def _make_animation(
     ani = animation.FuncAnimation(fig, _update, frames=total_frames, interval=800, repeat=False)
     ani.save(outfile, writer=animation.FFMpegWriter(fps=2))
     plt.close(fig)
-    print(f"🎞  Animation saved → {outfile}")
+    print(f"Animation saved → {outfile}")
 
 
 def parse_args(argv=None):

@@ -155,7 +155,7 @@ def main(
         "Horizontal_total": sum_horiz,
         "Vertical_total": sum_vert
     }).to_csv(out_csv, index=False)
-    print(f"💾 saved: {out_csv}")
+    print(f"saved: {out_csv}")
 
     fig, ax = plt.subplots(figsize=(10, 7)) 
    
@@ -187,7 +187,7 @@ def main(
     out_png = out_dir / "scatter_horizontal_vs_vertical_by_country.png"
     plt.savefig(out_png, dpi=300, bbox_inches="tight")
     plt.show()
-    print(f"📈 saved: {out_png}")
+    print(f"saved: {out_png}")
 
 
 def parse_args():

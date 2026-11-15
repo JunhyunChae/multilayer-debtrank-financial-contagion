@@ -59,7 +59,7 @@ with pd.ExcelWriter(by_q_path) as writer:
             "BIS_hits" : bis_tbl[q].values,
             "UN_hits"  : un_tbl[q].values,
         }).to_excel(writer, sheet_name=q[:31], index=False)
-print(f"✅ 분기별 hit 저장 → {by_q_path}")
+print(f"분기별 hit 저장 → {by_q_path}")
 
 bis_hits = bis_tbl.sum(axis=1).values
 un_hits  = un_tbl.sum(axis=1).values
@@ -70,7 +70,7 @@ pd.DataFrame({
     "BIS_hits" : bis_hits,
     "UN_hits"  : un_hits,
 }).to_excel(summary_path, index=False)
-print(f"✅ 누적 hit 요약 저장 → {summary_path}")
+print(f"누적 hit 요약 저장 → {summary_path}")
 
 def bubble(hits, base=3000, min_size=80):
     s = np.log1p(hits)
@@ -93,4 +93,4 @@ plot_thresh("Threshold Model – BIS Layer (≥8% Failure)",
 plot_thresh("Threshold Model – UN Layer (≥8% Failure)",
             un_hits,  'orange', out_dir/"threshold_UN.png")
 
-print("✅ 그래프 저장 완료: threshold_BIS.png / threshold_UN.png")
+print("그래프 저장 완료: threshold_BIS.png / threshold_UN.png")

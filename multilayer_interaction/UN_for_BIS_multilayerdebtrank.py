@@ -230,7 +230,7 @@ def run_multilayer(
         for per, hist in results_un.items():
             pd.DataFrame(hist, columns=countries).to_excel(writer, sheet_name=f"{per.year}-Q{per.quarter}")
 
-    print(f"📓 Multilayer results saved in {out_dir}")
+    print(f"Multilayer results saved in {out_dir}")
 
 
     map_dir = out_dir / "maps"
@@ -259,12 +259,12 @@ def run_multilayer(
                        map_dir / f"anim_un_{per.year}Q{per.quarter}.mp4",
                        title=f"UN  Risk Propagation {per.year}-Q{per.quarter}")
 
-    print(f"🗺️  Maps & animations saved in {map_dir}")
+    print(f"Maps & animations saved in {map_dir}")
 
 
 
 def parse_args():
-    p = argparse.ArgumentParser(description="Multi‑layer DebtRank (BIS ↔ UN)")
+    p = argparse.ArgumentParser(description="Multi‑layer DebtRank (BIS <-> UN)")
     p.add_argument("--base-dir", default="./", type=Path)
     p.add_argument("--default-file", default="./default/Default_Probabilities_5Years_Bond.xlsx", type=Path)
     p.add_argument("--out-dir", default="./output", type=Path)

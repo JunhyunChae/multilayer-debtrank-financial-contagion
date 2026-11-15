@@ -4,16 +4,9 @@ Research: Multilayer DebtRank Financial Risk Propagation
 
 # Multilayer DebtRank Systemic Risk Analysis
 
-This repository contains the code used for the research on international financial risk propagation using a multilayer network framework.
+Code for my research on how financial risk spreads between countries. It combines BIS Locational Banking Statistics (cross-border bank lending) with UN Comtrade data (trade) and runs a DebtRank contagion simulation on the two layers.
 
-The model integrates:
-
-- **BIS Locational Banking Statistics (financial layer)**
-- **UN Comtrade trade network (trade layer)**
-
-and applies a **DebtRank-based contagion simulation** to analyze cross-country systemic risk propagation.
-
-## Related Paper
+## Paper
 
 Chae, J., & Inoue, H. (2026). Multilayer Propagation of Cross-Country Systemic Risk. *Journal of Risk and Financial Management*, 19(3), 197. https://doi.org/10.3390/jrfm19030197
 
@@ -31,18 +24,3 @@ An earlier version, *A Quantitative Analysis of Financial Distress Propagation i
   doi     = {10.3390/jrfm19030197}
 }
 ```
-
-## Author
-
-Junhyun Chae  
-Graduate School of Information Science  
-University of Hyogo
-
-## Notes
-
-This repository includes:
-
-- DebtRank simulation code
-- Leverage matrix construction
-- Visualization scripts
-- Sensitivity analysis

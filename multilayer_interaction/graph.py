@@ -79,7 +79,7 @@ def plot_bis_un_comparison(norm_bis, norm_un, bub_bis, bub_un, labels, out_png):
 plot_bis_un_comparison(bis_norm, un_norm, bis_bub, un_bub, labels,
                        "debt_rank_vertical_BIS_vs_UN.png")
 
-print("✅ 그래프 저장 완료 → debt_rank_vertical_BIS_vs_UN.png")
+print("그래프 저장 완료 → debt_rank_vertical_BIS_vs_UN.png")
 
 
 
@@ -198,7 +198,7 @@ def plot(layer, norm, bub, color, out_png):
 plot("BIS", bis_norm, bis_bub, 'blue',   "bubble_BIS_all_periods.png")
 plot("UN",  un_norm,  un_bub,  'orange', "bubble_UN_all_periods.png")
 
-print("✅ 그래프 저장 완료: bubble_BIS_all_periods.png / bubble_UN_all_periods.png")
+print("그래프 저장 완료: bubble_BIS_all_periods.png / bubble_UN_all_periods.png")
 
 
 
@@ -298,7 +298,7 @@ triple("UN", exa_un, b_un_ex, 'orange',
        man_un,  b_un_m,
        "triple_UN_left.png")
 
-print("✅ 저장 완료 → triple_BIS_left.png / triple_UN_left.png")
+print("저장 완료 → triple_BIS_left.png / triple_UN_left.png")
 
 
 
@@ -407,7 +407,7 @@ plot_single("BIS vs UN vs Multilayer(UN)",
             exa_un,  bub_excel_un,
             "overlay_manual_vs_excel_UN.png")
 
-print("✅ 저장 완료 → overlay_manual_vs_excel_BIS.png / overlay_manual_vs_excel_UN.png")
+print("저장 완료 → overlay_manual_vs_excel_BIS.png / overlay_manual_vs_excel_UN.png")
 
 
 
@@ -430,7 +430,7 @@ def plot_bis_un_comparison(norm_bis, norm_un, bub_bis, bub_un, labels, outfile):
 plot_bis_un_comparison(bis_norm, un_norm, bis_bub, un_bub, labels,
                        "comparison_excel_BIS_vs_UN.png")
 
-print("✅ 저장 완료 → comparison_excel_BIS_vs_UN.png")
+print("저장 완료 → comparison_excel_BIS_vs_UN.png")
 
 
 

@@ -348,11 +348,11 @@ def run_simulation(
                 df.index.name = "Step"
                 sheet = f"{per}_L{ℓ}"[:31]
                 df.to_excel(writer, sheet_name=sheet)
-    print(f"📓 Results saved → {excel_out}")
+    print(f"Results saved → {excel_out}")
 
 
     if make_animation:
-        print("🎞  Generating animation … this can take a while on first run")
+        print("Generating animation … this can take a while on first run")
         _make_animation(results, wm, countries, coords, out_dir / f"{dataset}_propagation.mp4")
 
 
@@ -401,7 +401,7 @@ def _make_animation(
     ani = animation.FuncAnimation(fig, _update, frames=total_frames, interval=800, repeat=False)
     ani.save(outfile, writer=animation.FFMpegWriter(fps=2))
     plt.close(fig)
-    print(f"🎞  Animation saved → {outfile}")
+    print(f"Animation saved → {outfile}")
 
 
 
@@ -584,7 +584,7 @@ def plot(layer, norm, bub, color, out_png):
 plot("BIS", bis_norm, bis_bub, 'blue',   "bubble_BIS_all_periods.png")
 plot("UN",  un_norm,  un_bub,  'orange', "bubble_UN_all_periods.png")
 
-print("✅ 그래프 저장 완료: bubble_BIS_all_periods.png / bubble_UN_all_periods.png")
+print("그래프 저장 완료: bubble_BIS_all_periods.png / bubble_UN_all_periods.png")
 
 
 
@@ -697,7 +697,7 @@ triple("UN", exa_un, b_un_ex, 'orange',
        man_un,  b_un_m,
        "triple_UN_left.png")
 
-print("✅ 저장 완료 → triple_BIS_left.png / triple_UN_left.png")
+print("저장 완료 → triple_BIS_left.png / triple_UN_left.png")
 
 
 
@@ -812,5 +812,5 @@ plot_single("BIS vs UN vs Multilayer(UN)",
             exa_un,  bub_excel_un,
             "overlay_manual_vs_excel_UN.png")
 
-print("✅ 저장 완료 → overlay_manual_vs_excel_BIS.png / overlay_manual_vs_excel_UN.png")
+print("저장 완료 → overlay_manual_vs_excel_BIS.png / overlay_manual_vs_excel_UN.png")
 

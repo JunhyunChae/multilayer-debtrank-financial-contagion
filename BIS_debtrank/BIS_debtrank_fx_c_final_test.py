@@ -206,7 +206,7 @@ def animate_risk_propagation_debtrank(weight_matrices, countries, time_periods, 
 
     print("\n⏳ 1분간 대기 중...")
     time.sleep(60)
-    print("✅ 대기 완료. 계산을 계속 진행합니다.\n")
+    print("대기 완료. 계산을 계속 진행합니다.\n")
 
 
     all_risk_histories = calculate_risk_for_all_periods(

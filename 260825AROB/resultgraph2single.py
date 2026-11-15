@@ -35,11 +35,11 @@ out_png = out_dir / "BIS_final_risk_timeseries.png"
 plt.savefig(out_png, dpi=300, bbox_inches="tight")
 plt.show()
 
-print(f"✅ 시계열 그래프 저장 완료: {out_png}")
+print(f"시계열 그래프 저장 완료: {out_png}")
 
 summary_csv = out_dir / "BIS_final_risk_summary.csv"
 summary_df.to_csv(summary_csv)
-print(f"📄 요약 CSV 저장 완료: {summary_csv}")
+print(f"요약 CSV 저장 완료: {summary_csv}")
 
 
 
@@ -112,7 +112,7 @@ plt.tight_layout()
 p1 = out_dir / "bis_timeseries_highlight.png"
 plt.savefig(p1, dpi=300, bbox_inches="tight")
 plt.show()
-print(f"✅ 저장: {p1}")
+print(f"저장: {p1}")
 
 n = len(summary_df.columns)
 cols = 5
@@ -143,7 +143,7 @@ fig.tight_layout()
 p2 = out_dir / "bis_timeseries_small_multiples.png"
 fig.savefig(p2, dpi=300, bbox_inches="tight")
 plt.show()
-print(f"✅ 저장: {p2}")
+print(f"저장: {p2}")
 
 import matplotlib.ticker as ticker
 
@@ -168,7 +168,7 @@ plt.tight_layout()
 p3 = out_dir / "bis_final_risk_heatmap.png"
 plt.savefig(p3, dpi=300, bbox_inches="tight")
 plt.show()
-print(f"✅ 저장: {p3}")
+print(f"저장: {p3}")
 
 
 

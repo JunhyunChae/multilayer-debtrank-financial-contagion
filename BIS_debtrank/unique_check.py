@@ -64,7 +64,7 @@ df = pd.read_csv(csv_path)
 df.rename(columns=col_map, inplace=True)
 col = "L_DENOMCurrency denomination"
 if col not in df.columns:
-    raise KeyError(f"{col} 열이 여전히 없습니다. 실제 헤더를 확인해 보세요 ↖︎")
+    raise KeyError(f"{col} 열이 여전히 없습니다. 실제 헤더를 확인해 보세요")
 
 vals = df[col].dropna().unique()
 print("\nunique values:")

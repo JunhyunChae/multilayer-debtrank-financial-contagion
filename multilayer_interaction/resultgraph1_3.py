@@ -86,7 +86,7 @@ def plot_graph(file_path: Path):
     out_png = file_path.parent / "scatter_horizontal_vs_vertical_by_country_capped.png"
     plt.savefig(out_png, dpi=300, bbox_inches="tight")
     plt.show()
-    print(f"📈 캡핑된 라벨 위치가 적용된 그래프가 {out_png}에 저장되었습니다.")
+    print(f"캡핑된 라벨 위치가 적용된 그래프가 {out_png}에 저장되었습니다.")
 
 
 def parse_args():

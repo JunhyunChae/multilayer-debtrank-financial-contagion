@@ -64,7 +64,7 @@ def plot_thresh(title, hits, bub, color, out_file):
 plot_thresh("Threshold Model – BIS Layer (≥8% Failure)", bis_hits, bis_bub, 'blue', "threshold_BIS.png")
 plot_thresh("Threshold Model – UN Layer (≥8% Failure)",  un_hits,  un_bub,  'orange', "threshold_UN.png")
 
-print("✅ 저장 완료: threshold_BIS.png / threshold_UN.png")
+print("저장 완료: threshold_BIS.png / threshold_UN.png")
 
 out_path = Path("output/threshold_hits.xlsx")
 
@@ -75,7 +75,7 @@ df_hits = pd.DataFrame({
 })
 
 df_hits.to_excel(out_path, index=False)
-print(f"✅ 엑셀 저장 완료 → {out_path}")
+print(f"엑셀 저장 완료 → {out_path}")
 
 
 

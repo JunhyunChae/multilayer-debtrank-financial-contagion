@@ -61,5 +61,5 @@ global_month["date"] = pd.to_datetime(
 out_path = "UN_debtrank/global_exports_W00_2000_2023.csv"
 global_month.to_csv(out_path, index=False, encoding="utf-8-sig")
 
-print("✅ Global export series (partner=W00) saved")
+print("Global export series (partner=W00) saved")
 print(out_path)
