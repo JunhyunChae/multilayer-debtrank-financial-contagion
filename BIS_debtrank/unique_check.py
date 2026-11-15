@@ -1,8 +1,8 @@
 import pandas as pd
 from pathlib import Path
 
-file_path = Path("/Users/junhyunchae/Desktop/credit_/BIS_debtrank/WS_LBS_D_PUB_csv_flat.csv")
-out_path = Path("/Users/junhyunchae/Desktop/credit_/usd_eur_filtered.xlsx")
+file_path = Path("BIS_debtrank/WS_LBS_D_PUB_csv_flat.csv")
+out_path = Path("usd_eur_filtered.xlsx")
 chunksize = 500_000
 
 results = []
@@ -40,7 +40,7 @@ else:
 import pandas as pd
 from pathlib import Path
 
-file_path = Path("/Users/junhyunchae/Desktop/credit_/BIS_debtrank/WS_LBS_D_PUB_csv_flat.csv")
+file_path = Path("BIS_debtrank/WS_LBS_D_PUB_csv_flat.csv")
 
 columns = pd.read_csv(file_path, nrows=0).columns.tolist()
 

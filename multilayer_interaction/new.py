@@ -3,8 +3,8 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from pathlib import Path
 
-bis_path = Path("/Users/junhyunchae/Desktop/credit_/output/multilayer_results_BIS.xlsx")
-un_path  = Path("/Users/junhyunchae/Desktop/credit_/output/multilayer_results_UN.xlsx")
+bis_path = Path("output/multilayer_results_BIS.xlsx")
+un_path  = Path("output/multilayer_results_UN.xlsx")
 
 ISO2_TO_3 = {
     "AU": "AUS", "AT": "AUT", "BE": "BEL", "BR": "BRA", "CA": "CAN", "CH": "CHE", "CL": "CHL",
@@ -66,7 +66,7 @@ plot_thresh("Threshold Model – UN Layer (≥8% Failure)",  un_hits,  un_bub,  
 
 print("✅ 저장 완료: threshold_BIS.png / threshold_UN.png")
 
-out_path = Path("/Users/junhyunchae/Desktop/credit_/output/threshold_hits.xlsx")
+out_path = Path("output/threshold_hits.xlsx")
 
 df_hits = pd.DataFrame({
     "Country"   : labels,         

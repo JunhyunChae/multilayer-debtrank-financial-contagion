@@ -5,9 +5,9 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from pathlib import Path
 
-bis_path = Path("/Users/junhyunchae/Desktop/credit_/output/multilayer_results_BIS.xlsx")
-un_path  = Path("/Users/junhyunchae/Desktop/credit_/output/multilayer_results_UN.xlsx")
-out_dir  = Path("/Users/junhyunchae/Desktop/credit_/output")
+bis_path = Path("output/multilayer_results_BIS.xlsx")
+un_path  = Path("output/multilayer_results_UN.xlsx")
+out_dir  = Path("output")
 out_dir.mkdir(parents=True, exist_ok=True)
 
 ISO2_TO_3 = {
